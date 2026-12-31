@@ -1,0 +1,33 @@
+{
+  "id": "./",
+  "name": "الدليل الدوائي الشامل",
+  "short_name": "دليل الأدوية",
+  "description": "تطبيق طبي عربي متكامل يعمل بدون إنترنت للأدوية، المجسم التشريحي للجسم، التداخلات الدوائية، والحاسبات الطبية. إعداد وتصميم: علي صادق خليل عبدالله.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f172a",
+  "theme_color": "#0d9488",
+  "categories": [
+    "medical",
+    "health",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
