@@ -1,10 +1,15 @@
-const CACHE_NAME = 'drug-guide-v4';
+const CACHE_NAME = 'drug-guide-v5';
 const ASSETS = [
   './',
   './index.html',
   './styles.css',
   './drugs-1.js',
   './drugs-2.js',
+  './drugs-3.js',
+  './drugs-4.js',
+  './drugs-5.js',
+  './drugs-6.js',
+  './drugs-7.js',
   './interactions.js',
   './app.js',
   './manifest.json',
@@ -18,7 +23,11 @@ self.addEventListener('install', (e) => {
 });
 
 self.addEventListener('activate', (e) => {
-  e.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k)))));
+  e.waitUntil(
+    caches.keys().then((keys) =>
+      Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k)))
+    )
+  );
   self.clients.claim();
 });
 
