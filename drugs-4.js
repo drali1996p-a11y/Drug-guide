@@ -283,3 +283,6 @@ if (typeof DRUGS_DB !== "undefined" && Array.isArray(DRUGS_DB)) {
       category: "pressure",
       scientificClass: "مدر بول عروي سريع وقوي (Loop Diuretic)",
       dosage: "20-80 ملغ صباحاً فموياً أو وريدياً حسب درجة الوذ
+        }
+  );
+}
