@@ -278,11 +278,17 @@ if (typeof DRUGS_DB !== "undefined" && Array.isArray(DRUGS_DB)) {
       keywords: "ضغط مدر بول قلب كبد الداكتون"
     },
     {
+      {
       nameAr: "فيوروسيميد (لازيكس)",
       nameEn: "Furosemide",
       category: "pressure",
       scientificClass: "مدر بول عروي سريع وقوي (Loop Diuretic)",
-      dosage: "20-80 ملغ صباحاً فموياً أو وريدياً حسب درجة الوذ
-        }
+      dosage: "20-80 ملغ صباحاً فموياً أو وريدياً حسب درجة الوذمة واحتباس السوائل.",
+      notes: "مدر قوي لوذمات فشل القلب والكلى وارتفاع الضغط؛ يسبب نقص البوتاسيوم والصوديوم.",
+      organs: ["heart", "urology"],
+      bestForOrgans: ["heart", "urology"],
+      interactionTags: ["diuretic"],
+      keywords: "مدر بول وذمة سوائل قلب ضغط لازيكس"
+    }
   );
 }
