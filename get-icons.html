@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<body style="font-family:sans-serif;text-align:center;padding:40px;background:#0f172a;color:#fff;">
+  <h2>اضغط لتحميل أيقونات التطبيق</h2>
+  <button onclick="dl(192)" style="padding:14px 22px;font-size:16px;margin:10px;border-radius:10px;border:none;background:#0d9488;color:#fff;cursor:pointer;">⬇️ تحميل icon-192.png</button>
+  <button onclick="dl(512)" style="padding:14px 22px;font-size:16px;margin:10px;border-radius:10px;border:none;background:#0d9488;color:#fff;cursor:pointer;">⬇️ تحميل icon-512.png</button>
+  <script>
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+      <rect width="512" height="512" fill="#0f172a"/>
+      <rect x="36" y="36" width="440" height="440" rx="96" fill="#0d9488"/>
+      <circle cx="256" cy="256" r="152" fill="#ffffff"/>
+      <rect x="220" y="160" width="72" height="192" rx="18" fill="#0d9488"/>
+      <rect x="160" y="220" width="192" height="72" rx="18" fill="#0d9488"/>
+    </svg>`;
+    function dl(size) {
+      const img = new Image();
+      img.onload = () => {
+        const c = document.createElement('canvas');
+        c.width = c.height = size;
+        c.getContext('2d').drawImage(img, 0, 0, size, size);
+        c.toBlob(b => {
+          const a = document.createElement('a');
+          a.href = URL.createObjectURL(b);
+          a.download = `icon-${size}.png`;
+          a.click();
+        }, 'image/png');
+      };
+      img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+    }
+  </script>
+</body>
+</html>
