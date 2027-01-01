@@ -1,4 +1,3 @@
-// drugs-2.js — الدفعة الثانية (منقّحة بدون تكرار)
 
 if (typeof DRUGS_DB !== "undefined" && Array.isArray(DRUGS_DB)) {
   DRUGS_DB.push(
