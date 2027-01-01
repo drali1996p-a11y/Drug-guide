@@ -278,7 +278,6 @@ if (typeof DRUGS_DB !== "undefined" && Array.isArray(DRUGS_DB)) {
       keywords: "ضغط مدر بول قلب كبد الداكتون"
     },
     {
-      {
       nameAr: "فيوروسيميد (لازيكس)",
       nameEn: "Furosemide",
       category: "pressure",
