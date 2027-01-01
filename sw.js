@@ -10,6 +10,7 @@ const ASSETS = [
   './drugs-5.js',
   './drugs-6.js',
   './drugs-7.js',
+  './drugs-8.js',
   './interactions.js',
   './app.js',
   './manifest.json',
